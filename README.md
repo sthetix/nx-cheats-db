@@ -17,4 +17,4 @@ https://github.com/sthetix/nx-cheats-db/releases/latest
 | Gameplay + graphics codes | contents_complete.zip       | titles_complete.zip       |
 
 ## Cheats count
-152072 cheats in 3109 titles/10281 updates
+152085 cheats in 3109 titles/10281 updates
