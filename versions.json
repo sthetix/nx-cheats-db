@@ -3621,7 +3621,7 @@
         "0": "9FF5B75689118041",
         "65536": "135FA3083B5D2C4F",
         "latest": 65536,
-        "title": "Escape From a Deserted Island\n\uff5eThe Adventures of Nyanzou&Kumakichi: Escape Game Series\uff5e"
+        "title": "Escape From a Deserted Island \uff5eThe Adventures of Nyanzou&Kumakichi: Escape Game Series\uff5e"
     },
     "010008301A8C0000": {
         "131072": "B479184C0792C61C",
@@ -4752,7 +4752,8 @@
     },
     "01000A701DF4C000": {
         "196608": "E1E983ECAD6A6B6B",
-        "latest": 196608
+        "latest": 196608,
+        "title": "Combat Kart"
     },
     "01000A701FBB2000": {
         "131072": "FDF5951590EB0B0C",
@@ -13134,7 +13135,7 @@
     "01001BB00AC26000": {
         "0": "0409A7BBB5E88F40",
         "latest": 0,
-        "title": "STARSHIP AVENGER\nOperation: Take Back Earth"
+        "title": "STARSHIP AVENGER Operation: Take Back Earth"
     },
     "01001BB00C2EC000": {
         "0": "23D31C059BFC8121",
@@ -18086,17 +18087,6 @@
         "65536": "1982EBBF1D53D2CB",
         "latest": 65536
     },
-    "01002610207BC000": {
-        "131072": "51AB3381B7C8FF62",
-        "196608": "DA82A3AB4FDB5897",
-        "262144": "1CC8032DE8F0C01A",
-        "327680": "1CC8032DE8F0C01A",
-        "393216": "1CC8032DE8F0C01A",
-        "458752": "7FE6A6FAC9DE7589",
-        "65536": "B6404BE30AC8E61D",
-        "latest": 458752,
-        "title": "Party Party Time 3"
-    },
     "0100262009626000": {
         "0": "E927B1731AAB2542",
         "latest": 0,
@@ -21330,7 +21320,7 @@
         "327680": "3A86C66F1DD86FCE",
         "65536": "8C0D6633B623EC0C",
         "latest": 327680,
-        "title": "Caves of Qud"
+        "title": "Caves of Qud Nintendo Switch\u00a02 Edition"
     },
     "01002C80086E6000": {
         "0": "F8FA65DA5444C94F",
@@ -21358,12 +21348,6 @@
     "01002C8018554000": {
         "0": "7DF4ED0BA6CCF004",
         "latest": 0
-    },
-    "01002C8020DF4000": {
-        "131072": "5313A94B3C3911A3",
-        "65536": "8E962A5CE8B5C3FA",
-        "latest": 131072,
-        "title": "Twofold"
     },
     "01002C8023580000": {
         "65536": "8189A8051D21816D",
@@ -25631,26 +25615,6 @@
     "0100354012E7C000": {
         "0": "8D53DB9EE275BE4D",
         "latest": 0
-    },
-    "0100354017668000": {
-        "0": "BF0F0ED685722584",
-        "1048576": "77BDAC71E12FC327",
-        "1114112": "5AAFBE316ED31269",
-        "1179648": "EABC67CC4CF58A9E",
-        "131072": "0C49BCC7BAC294CD",
-        "196608": "0A911895E5EBBA96",
-        "262144": "68AE2A154491B064",
-        "327680": "23E7E8B02B401713",
-        "393216": "BD73252D6072FD06",
-        "524288": "56A6F16D088132AD",
-        "589824": "5EC597E637F1A571",
-        "65536": "542881CB188B5F12",
-        "655360": "CF33E51B9F5FDF68",
-        "851968": "6299F6667CD541E2",
-        "917504": "6299F6667CD541E2",
-        "983040": "D69E55BBFA46DB19",
-        "latest": 1179648,
-        "title": "A Little to the Left"
     },
     "0100354017669000": {
         "latest": 131072
@@ -32852,7 +32816,8 @@
         "524288": "4B1100D6ECE2388B",
         "589824": "A7BA294A80215886",
         "655360": "CE15FF9A5A7DAAB5",
-        "latest": 655360
+        "latest": 655360,
+        "title": "Daisenryaku SSB 2"
     },
     "010043B00AAC0000": {
         "0": "484911FD901D3C02",
@@ -35744,7 +35709,8 @@
     "0100492025B82000": {
         "131072": "9704D2C8D7B62D24",
         "65536": "9299ADE7662506D2",
-        "latest": 131072
+        "latest": 131072,
+        "title": "Next of Kin: Epiphany"
     },
     "010049301226E000": {
         "0": "4D8ABDC6F6C12841",
@@ -36136,7 +36102,7 @@
     "010049F016CA0000": {
         "0": "0B3F2D4DE49CC242",
         "latest": 0,
-        "title": "Escape from Mirrorland\n\uff5eThe Adventures of Nyanzou&Kumakichi: Escape Game Series\uff5e"
+        "title": "Escape from Mirrorland \uff5eThe Adventures of Nyanzou&Kumakichi: Escape Game Series\uff5e"
     },
     "010049F019906000": {
         "0": "B0641B61636207E5",
@@ -36256,17 +36222,6 @@
         "0": "DBA3C3C4AEB5A34B",
         "latest": 0,
         "title": "Power Racing Bundle"
-    },
-    "01004A30149A6000": {
-        "0": "72042F56058B3244",
-        "131072": "5D786F3F88E78542",
-        "196608": "103FEB327168D94B",
-        "262144": "0E6A6F07BFB9B840",
-        "393216": "9E29B19B27D27485",
-        "458752": "18A0E13F0B27E3D1",
-        "65536": "F4DB37C05228CE4A",
-        "latest": 458752,
-        "title": "Burger Bistro Story"
     },
     "01004A301AAFA000": {
         "0": "BF0842F6054DFB1A",
@@ -36888,13 +36843,6 @@
     "01004B701B71A000": {
         "0": "EAEB963254E5CD3E",
         "latest": 0
-    },
-    "01004B702378C000": {
-        "131072": "33C1E7D1AACC7FDF",
-        "196608": "E9286BD86A721EAC",
-        "65536": "6EA168AD95849AB4",
-        "latest": 196608,
-        "title": "hololive Treasure Mountain MegaPack"
     },
     "01004B800AF5A000": {
         "0": "B98E9D18B061B2F0",
@@ -48244,13 +48192,6 @@
         "latest": 655360,
         "title": "SUPER ROBOT WARS Y"
     },
-    "010063302712A000": {
-        "131072": "A2E2C7FF783CAFF5",
-        "196608": "63070A5820482DA2",
-        "262144": "CCE53AD937702726",
-        "latest": 262144,
-        "title": "FOUNTAINS"
-    },
     "0100634008266000": {
         "0": "7900C5A0E6987541",
         "196608": "DC0CD5277FA40F49",
@@ -53756,13 +53697,6 @@
     "01006E500BE94000": {
         "0": "511725BBB7FFE9DB",
         "latest": 0
-    },
-    "01006E50172EA000": {
-        "131072": "BBBD00F230EC1FEF",
-        "196608": "47F7ADE91DC0EF6C",
-        "327680": "454079636BB95D5A",
-        "latest": 327680,
-        "title": "Botany Manor"
     },
     "01006E5018158000": {
         "0": "0883FAD69334EAFE",
@@ -64481,10 +64415,6 @@
         "latest": 0,
         "title": "Flannel Amethyst"
     },
-    "0100839022642000": {
-        "65536": "C51DE3934A1C42F8",
-        "latest": 65536
-    },
     "010083A00B2DA000": {
         "131072": "9785B48925AC634D",
         "65536": "89B3007E82AE104A",
@@ -65293,7 +65223,8 @@
     },
     "0100854029C72000": {
         "65536": "00402CFB7CD5053D",
-        "latest": 65536
+        "latest": 65536,
+        "title": "The Last Cat in the Universe"
     },
     "010085500130A000": {
         "0": "9965DA8B232C4D4B",
@@ -66013,13 +65944,6 @@
         "0": "C109DCC51EB51584",
         "latest": 0,
         "title": "Plantera Deluxe"
-    },
-    "010087000FD2A000": {
-        "0": "A5EB5327BF06FF45",
-        "131072": "2813291BF1378370",
-        "65536": "BB97F3E92C378B41",
-        "latest": 131072,
-        "title": "Station Manager"
     },
     "0100870012912000": {
         "0": "983E28B1198AE349",
@@ -81038,13 +80962,6 @@
         "0": "8C5BEA01D81B229C",
         "latest": 0
     },
-    "0100A4B01F740000": {
-        "196608": "7E411AC32666B3D4",
-        "262144": "0765020BC08FA0FE",
-        "327680": "0765020BC08FA0FE",
-        "latest": 327680,
-        "title": "Minami Lane"
-    },
     "0100A4C011F2C000": {
         "0": "278AFA16B913B94A",
         "131072": "AEF9FC9E8BFB2443",
@@ -82257,7 +82174,7 @@
         "917504": "0775E86DD72E8545",
         "983040": "55DCCE87699CF94C",
         "latest": 1114112,
-        "title": "Baldo\nThe guardian owls"
+        "title": "Baldo The guardian owls"
     },
     "0100A7500DF64000": {
         "0": "404C24B13D16DA49",
@@ -83426,11 +83343,6 @@
         "latest": 196608,
         "title": "Lyrica2 Stars Align"
     },
-    "0100A9C01FD06000": {
-        "131072": "0A2B93CDFA37CBD0",
-        "latest": 131072,
-        "title": "Herdling"
-    },
     "0100A9D00B31A000": {
         "0": "AFC91613633A6041",
         "latest": 0,
@@ -83727,7 +83639,7 @@
     "0100AA30161C6000": {
         "0": "1F1CE1B38DDC874E",
         "latest": 0,
-        "title": "Prepare the First RPG Village\n\uff5eThe Adventures of Nyanzou&Kumakichi: Escape Game Series\uff5e"
+        "title": "Prepare the First RPG Village \uff5eThe Adventures of Nyanzou&Kumakichi: Escape Game Series\uff5e"
     },
     "0100AA301A99E000": {
         "0": "BF7D2669C6BE5228",
@@ -87672,15 +87584,6 @@
     "0100B24018D64000": {
         "0": "9697B8ABA890005C",
         "latest": 0
-    },
-    "0100B2401D2A8000": {
-        "131072": "2C83BF9603E96904",
-        "196608": "76D02B9D7E5A9901",
-        "262144": "EE9FCC7872F3D7F0",
-        "327680": "B218164FDE67A78C",
-        "65536": "6DAC27B8AEF5FF9B",
-        "latest": 327680,
-        "title": "Urban Myth Dissolution Center"
     },
     "0100B25009B96000": {
         "0": "322C9C282A654EF6",
@@ -93928,24 +93831,6 @@
         "65536": "813B85FDCA63512C",
         "latest": 65536
     },
-    "0100BEE017FC0000": {
-        "0": "2C082AEEC1169B07",
-        "1114112": "6DAAE3030722D723",
-        "1179648": "6E312057229C9778",
-        "131072": "C2AFB7C631BF64CB",
-        "196608": "6B30B0B2EECF9D11",
-        "262144": "23D246AB5258318C",
-        "327680": "E59569F3E36859BA",
-        "393216": "AD33FCC4A7DA5D03",
-        "524288": "901B04EE8040D840",
-        "589824": "E395C1DB511DF6F3",
-        "65536": "3C2BA1283F841485",
-        "786432": "6614237A789AC1EA",
-        "917504": "F98DBAEE9DF645B2",
-        "983040": "D6C9DBF85148992E",
-        "latest": 1179648,
-        "title": "Just Dance\u00a9"
-    },
     "0100BEE017FC1000": {
         "latest": 0
     },
@@ -95305,7 +95190,7 @@
     "0100C1D01F5C8000": {
         "65536": "14826CC4D6340A69",
         "latest": 65536,
-        "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon?\n~Fullland of Water and Light~"
+        "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon? ~Fullland of Water and Light~"
     },
     "0100C1D025AC4000": {
         "131072": "F9866A49A1D6B84C",
@@ -96126,31 +96011,6 @@
         "0": "F54A8A131004D48D",
         "latest": 65536,
         "title": "Dragon Quest Builders\u2122 Demo"
-    },
-    "0100C3601518C000": {
-        "1048576": "3D88BE404A1D4E53",
-        "1114112": "DE76A0DDE8627489",
-        "1179648": "1E7EF515F6F8FA05",
-        "1245184": "5BD7719BCEB601AA",
-        "131072": "03E981B9E857B0DA",
-        "1310720": "E226B8631D7332A5",
-        "1441792": "4B678413507C3BAC",
-        "1507328": "C926A58A14DFBD46",
-        "1572864": "0169D0F1C9B8394B",
-        "262144": "14C63A4C14238D73",
-        "327680": "84E4814019AA3351",
-        "393216": "0219B0FC68365B51",
-        "524288": "2D6730995372F5DB",
-        "589824": "9DDAA07A2DA805A3",
-        "65536": "41BE2E3F46626537",
-        "655360": "BEBDAFBA73745007",
-        "720896": "12A21625E6901ABF",
-        "786432": "46A51A8220E1BB0E",
-        "851968": "991C192C8DF7CA0E",
-        "917504": "4530D63DD97CCB29",
-        "983040": "4ADBE7919BBF562B",
-        "latest": 1572864,
-        "title": "Sid Meier's Civilization\u00ae VII"
     },
     "0100C360174C6000": {
         "0": "781A99CFA133E2AA",
@@ -97997,13 +97857,6 @@
     "0100C6B00EAAA000": {
         "0": "6DCB02266553BB40",
         "latest": 0
-    },
-    "0100C6B010FD6000": {
-        "131072": "A45AD1C31E04D830",
-        "262144": "C37429536132CE28",
-        "327680": "A8FCC442D053C28A",
-        "latest": 327680,
-        "title": "Lake"
     },
     "0100C6B028F38000": {
         "65536": "A3FDDCB875390A25",
@@ -112529,13 +112382,6 @@
         "latest": 196608,
         "title": "Witchtastic"
     },
-    "0100E40022CE2000": {
-        "196608": "409C4E7FF5936CC5",
-        "327680": "C12DC02E69767D22",
-        "65536": "43F3E3058792472F",
-        "latest": 327680,
-        "title": "Azure Striker Gunvolt Trilogy Enhanced"
-    },
     "0100E41016E6C000": {
         "131072": "C5CB2C45410908B0",
         "65536": "F40A305CFB15E3C8",
@@ -113749,11 +113595,6 @@
         "latest": 65536,
         "title": "BANCHOU TACTICS"
     },
-    "0100E6402080A000": {
-        "65536": "7BA6F09B7987B5A7",
-        "latest": 65536,
-        "title": "Spirit Valor"
-    },
     "0100E65002BB8000": {
         "0": "F0D30A674A2813C7",
         "1048576": "881E68DE8FEC284D",
@@ -113909,7 +113750,7 @@
         "917504": "595092AECA65D12A",
         "983040": "08FDE13CBEBAA330",
         "latest": 983040,
-        "title": "Ravenswatch - Legendary Edition"
+        "title": "Ravenswatch"
     },
     "0100E670214E0000": {
         "65536": "0AA538E4358473B5",
@@ -118290,7 +118131,8 @@
     },
     "0100EF2025130000": {
         "65536": "25CCC568FF10EECA",
-        "latest": 65536
+        "latest": 65536,
+        "title": "Relic Digger"
     },
     "0100EF3007250000": {
         "latest": 0
@@ -118910,10 +118752,6 @@
         "327680": "6127366A827A97B5",
         "latest": 327680,
         "title": "Lost in Random: The Eternal Die"
-    },
-    "0100F07026DA8000": {
-        "65536": "A1BA532E6151E8A5",
-        "latest": 65536
     },
     "0100F070298B2000": {
         "65536": "695E4AA519C96BCA",
@@ -119628,15 +119466,6 @@
     "0100F1B01C94E000": {
         "0": "3066B272988DEFEA",
         "latest": 0
-    },
-    "0100F1B026B30000": {
-        "196608": "77D242E945610944",
-        "262144": "7311BBB0685FADEA",
-        "327680": "8FCDF9946B81B492",
-        "393216": "22354773DC1F900C",
-        "458752": "2B7BACD27AE81B1D",
-        "latest": 458752,
-        "title": "Moomintroll: Winter's Warmth"
     },
     "0100F1C012E5A000": {
         "0": "CE958BE4169CA449",
@@ -124740,16 +124569,6 @@
         "0": "093BFABF4DF3CD7C",
         "latest": 0
     },
-    "0100FC20214B2000": {
-        "131072": "AD370CC6360BC197",
-        "196608": "0722DBD12BB17B97",
-        "327680": "03CD4543EE8B0961",
-        "458752": "958A588818E05F70",
-        "65536": "2731A67A5F3859F3",
-        "655360": "1E41120D264E12C5",
-        "latest": 655360,
-        "title": "Rooftops & Alleys: The Parkour Game"
-    },
     "0100FC2025EC8000": {
         "65536": "BC725B9E88CDB43F",
         "latest": 65536,
@@ -125227,10 +125046,6 @@
     "0100FD50185E2000": {
         "0": "0686217B72A42475",
         "latest": 0
-    },
-    "0100FD501F95A000": {
-        "65536": "D6821665DF7736A6",
-        "latest": 65536
     },
     "0100FD600DFDC000": {
         "0": "BF57B4D7BA5EF145",
